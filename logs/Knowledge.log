@@ -193,3 +193,198 @@
 2025-11-14 13:21:28,758 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 242, Duration: 0ms
 2025-11-14 13:21:28,926 - Knowledge - INFO - Saving knowledge to Redis...
 2025-11-14 13:21:29,131 - Knowledge - INFO - Knowledge saved to Redis successfully
+2025-11-14 13:38:58,498 - Knowledge - INFO - Created shared MongoDB connection pool
+2025-11-14 13:38:58,834 - Knowledge - INFO - Starting Knowledge Graph processing with 20 threads
+2025-11-14 13:38:59,018 - Knowledge - INFO - Initial configuration: chunk_size=65536, max_cache_size=500
+2025-11-14 13:38:59,176 - Knowledge - INFO - Knowledge Graph concurrency configuration: workers=20, max_batch_size=25, max_concurrent_llm_calls=50
+2025-11-14 13:39:00,054 - Knowledge - INFO - 🔍 _load_persisted_knowledge called - checking for Redis optimization
+2025-11-14 13:39:00,221 - Knowledge - WARNING - ❌ load_from_redis method not found - Redis support not attached
+2025-11-14 13:39:00,396 - Knowledge - INFO - load persisted knowledge: begin
+2025-11-14 13:39:00,767 - Knowledge - INFO - Persisted knowledge files in /app/data/T0015/225773/b7996j8/calculator-225773/.knowledge have been renamed to use .json
+2025-11-14 13:39:00,939 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:01,096 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:01,350 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:01,518 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:01,691 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/component/Button.js
+2025-11-14 13:39:01,940 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 85ms
+2025-11-14 13:39:02,714 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: src/component/Button.js, Duration: 596ms
+2025-11-14 13:39:02,899 - Knowledge - INFO - persist search terms embedding for src/component/Button.js
+2025-11-14 13:39:03,108 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/component/Button.js
+2025-11-14 13:39:03,314 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:03,481 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:03,734 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:03,940 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:04,109 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/component/ButtonPanel.js
+2025-11-14 13:39:04,373 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 75ms
+2025-11-14 13:39:04,821 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: src/component/ButtonPanel.js, Duration: 293ms
+2025-11-14 13:39:05,024 - Knowledge - INFO - persist search terms embedding for src/component/ButtonPanel.js
+2025-11-14 13:39:05,181 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/component/ButtonPanel.js
+2025-11-14 13:39:05,393 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:05,561 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:05,852 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:06,046 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:06,228 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/logic/isNumber.js
+2025-11-14 13:39:06,470 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 81ms
+2025-11-14 13:39:06,898 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: src/logic/isNumber.js, Duration: 242ms
+2025-11-14 13:39:07,062 - Knowledge - INFO - persist search terms embedding for src/logic/isNumber.js
+2025-11-14 13:39:07,268 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/logic/isNumber.js
+2025-11-14 13:39:07,436 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:07,619 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:07,860 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:08,037 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:08,206 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/package.json
+2025-11-14 13:39:08,481 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 91ms
+2025-11-14 13:39:08,915 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: package.json, Duration: 217ms
+2025-11-14 13:39:09,098 - Knowledge - INFO - persist search terms embedding for package.json
+2025-11-14 13:39:09,303 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/package.json
+2025-11-14 13:39:09,502 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:09,665 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:09,909 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:10,073 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:10,225 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/component/Button.css
+2025-11-14 13:39:10,527 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 91ms
+2025-11-14 13:39:10,924 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: src/component/Button.css, Duration: 233ms
+2025-11-14 13:39:11,134 - Knowledge - INFO - persist search terms embedding for src/component/Button.css
+2025-11-14 13:39:11,338 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/component/Button.css
+2025-11-14 13:39:11,524 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:11,678 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:11,972 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:12,147 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:12,310 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/component/ButtonPanel.css
+2025-11-14 13:39:12,559 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 82ms
+2025-11-14 13:39:13,020 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: src/component/ButtonPanel.css, Duration: 252ms
+2025-11-14 13:39:13,175 - Knowledge - INFO - persist search terms embedding for src/component/ButtonPanel.css
+2025-11-14 13:39:13,356 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/component/ButtonPanel.css
+2025-11-14 13:39:13,567 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:13,736 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:13,946 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:14,098 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:14,260 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/component/Display.js
+2025-11-14 13:39:14,495 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 81ms
+2025-11-14 13:39:14,914 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: src/component/Display.js, Duration: 240ms
+2025-11-14 13:39:15,078 - Knowledge - INFO - persist search terms embedding for src/component/Display.js
+2025-11-14 13:39:15,291 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/component/Display.js
+2025-11-14 13:39:15,447 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:15,625 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:15,840 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:15,996 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:16,185 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/index.js
+2025-11-14 13:39:16,418 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 77ms
+2025-11-14 13:39:16,775 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: src/index.js, Duration: 194ms
+2025-11-14 13:39:16,934 - Knowledge - INFO - persist search terms embedding for src/index.js
+2025-11-14 13:39:17,147 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/index.js
+2025-11-14 13:39:17,322 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:17,484 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:17,754 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:17,916 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:18,071 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/component/Display.css
+2025-11-14 13:39:18,335 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 77ms
+2025-11-14 13:39:18,775 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: src/component/Display.css, Duration: 282ms
+2025-11-14 13:39:18,929 - Knowledge - INFO - persist search terms embedding for src/component/Display.css
+2025-11-14 13:39:19,111 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/component/Display.css
+2025-11-14 13:39:19,342 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:19,497 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:19,746 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:19,911 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:20,084 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/index.css
+2025-11-14 13:39:20,337 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 72ms
+2025-11-14 13:39:20,692 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: src/index.css, Duration: 200ms
+2025-11-14 13:39:20,909 - Knowledge - INFO - persist search terms embedding for src/index.css
+2025-11-14 13:39:21,073 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/index.css
+2025-11-14 13:39:21,249 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:21,452 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:21,674 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:21,880 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:22,044 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/component/App.css
+2025-11-14 13:39:22,309 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 91ms
+2025-11-14 13:39:22,759 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: src/component/App.css, Duration: 273ms
+2025-11-14 13:39:22,958 - Knowledge - INFO - persist search terms embedding for src/component/App.css
+2025-11-14 13:39:23,129 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/component/App.css
+2025-11-14 13:39:23,288 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:23,434 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:23,694 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:23,849 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:24,036 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/public/index.html
+2025-11-14 13:39:24,260 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 81ms
+2025-11-14 13:39:25,011 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: public/index.html, Duration: 538ms
+2025-11-14 13:39:25,190 - Knowledge - INFO - persist search terms embedding for public/index.html
+2025-11-14 13:39:25,393 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/public/index.html
+2025-11-14 13:39:25,545 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:25,704 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:25,934 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:26,089 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:26,268 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/public/manifest.json
+2025-11-14 13:39:26,550 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 83ms
+2025-11-14 13:39:27,031 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: public/manifest.json, Duration: 319ms
+2025-11-14 13:39:27,177 - Knowledge - INFO - persist search terms embedding for public/manifest.json
+2025-11-14 13:39:27,327 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/public/manifest.json
+2025-11-14 13:39:27,514 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:27,681 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:27,911 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:28,095 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:28,256 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/component/App.js
+2025-11-14 13:39:28,490 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 72ms
+2025-11-14 13:39:28,878 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: src/component/App.js, Duration: 225ms
+2025-11-14 13:39:29,036 - Knowledge - INFO - persist search terms embedding for src/component/App.js
+2025-11-14 13:39:29,201 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/component/App.js
+2025-11-14 13:39:29,365 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:29,551 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:29,806 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:30,075 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:30,305 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/README.md
+2025-11-14 13:39:30,586 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 86ms
+2025-11-14 13:39:31,089 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: README.md, Duration: 312ms
+2025-11-14 13:39:31,246 - Knowledge - INFO - persist search terms embedding for README.md
+2025-11-14 13:39:31,411 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/README.md
+2025-11-14 13:39:31,662 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:31,826 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:32,068 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:32,230 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:32,379 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/logic/calculate.js
+2025-11-14 13:39:32,622 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 76ms
+2025-11-14 13:39:33,056 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: src/logic/calculate.js, Duration: 244ms
+2025-11-14 13:39:33,219 - Knowledge - INFO - persist search terms embedding for src/logic/calculate.js
+2025-11-14 13:39:33,431 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/logic/calculate.js
+2025-11-14 13:39:33,623 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:33,825 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:34,091 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:34,268 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:34,453 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/component/App.test.js
+2025-11-14 13:39:34,705 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 80ms
+2025-11-14 13:39:35,169 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: src/component/App.test.js, Duration: 290ms
+2025-11-14 13:39:35,376 - Knowledge - INFO - persist search terms embedding for src/component/App.test.js
+2025-11-14 13:39:35,592 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/component/App.test.js
+2025-11-14 13:39:35,813 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:35,979 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:36,262 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:36,455 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:36,668 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/logic/calculate.test.js
+2025-11-14 13:39:36,957 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 78ms
+2025-11-14 13:39:37,347 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: src/logic/calculate.test.js, Duration: 220ms
+2025-11-14 13:39:37,547 - Knowledge - INFO - persist search terms embedding for src/logic/calculate.test.js
+2025-11-14 13:39:37,726 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/logic/calculate.test.js
+2025-11-14 13:39:37,898 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:38,081 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:38,287 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/calculator-225773.git:kavia-master
+2025-11-14 13:39:38,451 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f444bc9e310>
+2025-11-14 13:39:38,620 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/logic/operate.js
+2025-11-14 13:39:38,850 - Knowledge - INFO - [MONGODB_OP] Completed: persist, Collection: file_info, Duration: 72ms
+2025-11-14 13:39:39,299 - Knowledge - INFO - [REDIS_OP] Completed: store_embedding, Key: src/logic/operate.js, Duration: 248ms
+2025-11-14 13:39:39,464 - Knowledge - INFO - persist search terms embedding for src/logic/operate.js
+2025-11-14 13:39:39,617 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/225773/b7996j8/calculator-225773/src/logic/operate.js
+2025-11-14 13:39:39,788 - Knowledge - INFO - Loaded 19 files from persisted knowledge
+2025-11-14 13:39:39,960 - Knowledge - INFO - load persisted knowledge: end
+2025-11-14 13:39:40,210 - Knowledge - INFO - Redis support added with prefix knowledge:b7996j8:
+2025-11-14 13:39:40,413 - Knowledge - INFO - Starting knowledge initialization for ID: TNi3pa-b7996j8
+2025-11-14 13:39:40,625 - Knowledge - INFO - 🔍 Checking Redis for build_id: b7996j8
+2025-11-14 13:39:40,822 - Knowledge - INFO - 🔍 Full session ID: TNi3pa-b7996j8
+2025-11-14 13:39:40,985 - Knowledge - INFO - 🔍 Redis prefix will be: knowledge:b7996j8:
+2025-11-14 13:39:41,227 - Knowledge - INFO - 🔍 Using attached load_from_redis() method
+2025-11-14 13:39:41,385 - Knowledge - INFO - 🔍 Attempting to load knowledge from Redis...
+2025-11-14 13:39:41,581 - Knowledge - INFO - 🔍 Using derived instance_id for Redis lookup: b7996j8
+2025-11-14 13:39:43,699 - Knowledge - INFO - ✅ Redis cache found! Loading knowledge...
+2025-11-14 13:39:43,925 - Knowledge - INFO - ✅ Successfully loaded from Redis: 19 files
+2025-11-14 13:39:44,107 - Knowledge - INFO - ✅ Redis load complete: 19 files in 2.88s
+2025-11-14 13:39:44,255 - Knowledge - INFO - ⚡ Total Redis path: 2.88s (vs ~300s from disk)
+2025-11-14 13:39:44,486 - Knowledge - INFO - Saving knowledge to Redis...
+2025-11-14 13:39:44,692 - Knowledge - INFO - Knowledge saved to Redis successfully
